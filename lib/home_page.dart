@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:notes_firebase/auth_service.dart';
 import 'service.dart';
 
 class HomePage extends StatefulWidget {
@@ -31,6 +32,13 @@ class _HomePageState extends State<HomePage> {
               setState(() {
                 showFavorites = !showFavorites;
               });
+            },
+          ),
+
+          IconButton(
+            icon: Icon(Icons.logout, color: Colors.white),
+            onPressed: () {
+              AuthService().signOut();
             },
           ),
         ],

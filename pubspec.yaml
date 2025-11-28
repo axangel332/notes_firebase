@@ -32,9 +32,12 @@ dependencies:
     sdk: flutter
 
   firebase_core: ^3.10.0
-  cloud_firestore: ^5.6.0
   firebase_auth: ^5.3.1 
   google_sign_in: ^6.2.1 
+  image_picker: ^1.1.1
+  cloud_firestore: ^5.0.0
+  cloudinary_public: ^0.21.0
+
 
 
   cupertino_icons: ^1.0.8
